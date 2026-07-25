@@ -5,12 +5,14 @@ void learningReferenceConcept();
 void learningConstructorConcept();
 void learningShallowDeepCopyConstructorConceptWithSharedPtr();
 void learningShallowDeepCopyConstructorWithoutSharedPtr();
+void learnOperatorOverloadingConcept();
 
 int main() {
-    learningPointerToFunctionConcept();
+     learningPointerToFunctionConcept();
     learningReferenceConcept();
     learningConstructorConcept();
-    learningShallowDeepCopyConstructorConceptWithSharedPtr();
-    learningShallowDeepCopyConstructorWithoutSharedPtr();
+    //learningShallowDeepCopyConstructorConceptWithSharedPtr();
+    //learningShallowDeepCopyConstructorWithoutSharedPtr();
+    learnOperatorOverloadingConcept();
     return 0;
 }
